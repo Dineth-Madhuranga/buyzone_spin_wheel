@@ -19,12 +19,12 @@ export function segCenterDeg(idx) {
 
 /**
  * Pre-determined outcome engine.
- * R in [0,100]:  R <= 40 → Win (green),  R > 40 → Loss (red)
+ * R in [0,100]:  R <= 80 → Win (pink),  R > 80 → Loss (gray)
  * Returns { isWin, segIdx, targetAngleDeg }
  */
 export function determineOutcome() {
   const R = Math.random() * 100;
-  const isWin = R <= 40;
+  const isWin = R <= 80;
 
   const candidates = SEGMENTS
     .map((s, i) => ({ s, i }))
